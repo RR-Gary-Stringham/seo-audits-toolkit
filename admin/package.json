@@ -5,7 +5,7 @@
     "dependencies": {
         "@material-ui/data-grid": "^4.0.0-alpha.23",
         "@testing-library/jest-dom": "^5.11.10",
-        "@testing-library/react": "^11.2.5",
+        "@testing-library/react": "^11.2.7",
         "@testing-library/user-event": "^13.1.0",
         "prop-types": "^15.7.2",
         "ra-data-django-rest-framework": "^0.1.5",
